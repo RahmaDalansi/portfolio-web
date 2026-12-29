@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | My Portfolio for a Web Project</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript" src="js/script.js"></script>
+</head>
+<body>
+    <header>
+        <p class="eyebrow">Rahma Dalansi &bull; Web Programming I</p>
+        <h1>My Portfolio for a Web Project</h1>
+        <p class="subtitle">Computer Engineering Student at IIT Sfax & Information Systems Developer</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active-link">Home</a></li>
+            <li><a href="academic.html">Academic</a></li>
+            <li><a href="skills.html">IT Skills</a></li>
+            <li><a href="internships.html">Internships</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quiz.html">Video Quiz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="testimonial.html">IIT Sfax</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section>
+            <h2>Welcome to My Digital Portfolio</h2>
+            <div class="profile-placeholder">
+                <img src="images/profile.jpg" alt="Rahma Dalansi" title="Rahma Dalansi" />
+            </div>
+
+            <p>
+                Hello, I am <strong>Rahma Dalansi</strong>, a 23-year-old
+                <mark>Information Systems Developer</mark> and <strong>1st-year Computer Engineering student</strong>
+                at the <em>Institut International de Technologie (IIT)</em> in Sfax, Tunisia.
+            </p>
+            <p>
+                After earning my Baccalaureate at <strong>Lyc&eacute;e Pilote Sfax Farhat Hached</strong>
+                and studying Information Technology (<em>D&eacute;veloppement des Syst&egrave;mes d&rsquo;Information</em>)
+                at <strong>ISET</strong>, I have built a strong foundation spanning full-stack web development
+                (HTML, CSS, Bootstrap, JavaScript, Angular, React.js, Next.js, PHP), backend engineering
+                (Java/Spring Boot, Python/Django, C, .NET), and relational databases (SQL).
+            </p>
+            <p>
+                Curious, detail-oriented, and multilingual (Arabic, French, English, and Spanish),
+                I love turning complex technical ideas into elegant, user-friendly experiences.
+            </p>
+        </section>
+
+        <section>
+            <h2>Video CV Showcase</h2>
+            <p>
+                this is a video cv I did for a french project before
+            </p>
+            <video class="embed-frame" controls="controls" poster="">
+                <source src="videos/cv_video.mp4" type="video/mp4" />
+            </video>
+
+        </section>
+
+        <section class="wheel-wrapper">
+            <h2>Explore my Portfolio with an element of surprise!</h2>
+            <p>Turn the wheel below to preview and jump to any page:</p>
+            <div class="wheel-pointer"></div>
+                <div class="wheel-stage">
+                    <div class="wheel" id="vintageWheel">
+                    <div class="wheel-label" style="transform: rotate(0deg);">Home</div>
+                    <div class="wheel-label" style="transform: rotate(36deg);">Academic</div>
+                    <div class="wheel-label" style="transform: rotate(72deg);">IT Skills</div>
+                    <div class="wheel-label" style="transform: rotate(108deg);">Internships</div>
+                    <div class="wheel-label" style="transform: rotate(144deg);">Events</div>
+                    <div class="wheel-label" style="transform: rotate(180deg);">Courses</div>
+                    <div class="wheel-label" style="transform: rotate(216deg);">Passions</div>
+                    <div class="wheel-label" style="transform: rotate(252deg);">Video Quiz</div>
+                    <div class="wheel-label" style="transform: rotate(288deg);">Contact</div>
+                    <div class="wheel-label" style="transform: rotate(324deg);">IIT Sfax</div>
+                    
+                    <div class="wheel-center">EXPLORE</div>
+                    
+                </div>
+            </div>
+            <div>
+                <button type="button" class="btn" onclick="turnWheel(-1)">&#9664; Previous</button>
+                <button type="button" class="btn btn-rose" onclick="spinRandomWheel()">&#8635; Spin Wheel</button>
+                <button type="button" class="btn" onclick="turnWheel(1)">Next &#9654;</button>
+            </div>
+            <div class="wheel-result-box">
+                <h3 id="wheelPageTitle">1. Home</h3>
+                <p id="wheelPageDesc">Biography, local CV video placeholder and social links.</p>
+                <a id="wheelPageLink" href="index.html" class="btn btn-sage">Open Home Page</a>
+            </div>
+        </section>
+
+        <aside>
+            <h3>Connect With Me</h3>
+            <p>
+                <a href="" class="btn btn-sage">Email: rahmadalansi@gmail.com</a>
+                <a href="https://github.com/RahmaDalansi" target="_blank" class="btn">GitHub</a>
+                <a href="https://www.linkedin.com/in/rahma-d-997302141/" target="_blank" class="btn btn-rose">LinkedIn</a>
+            </p>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; Developed by Rahma Dalansi &mdash; My Portfolio for a Web Project</p>
+        <p>
+            <a href="">rahmadalansi@gmail.com</a> |
+            <a href="https://github.com/RahmaDalansi" target="_blank">GitHub</a> |
+            <a href="https://www.linkedin.com/in/rahma-d-997302141/" target="_blank">LinkedIn</a>
+        </p>
+    </footer>
+</body>
+</html>

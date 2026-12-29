@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | My Portfolio for a Web Project</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript" src="js/script.js"></script>
+</head>
+<body>
+    <header>
+        <p class="eyebrow">Rahma Dalansi &bull; Web Programming I</p>
+        <h1>My Portfolio for a Web Project</h1>
+        <p class="subtitle">Computer Engineering Student at IIT Sfax & Information Systems Developer</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="academic.html">Academic</a></li>
+            <li><a href="skills.html">IT Skills</a></li>
+            <li><a href="internships.html">Internships</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quiz.html">Video Quiz</a></li>
+            <li><a href="contact.html" class="active-link">Contact</a></li>
+            <li><a href="testimonial.html">IIT Sfax</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section>
+            <h2>Contact Me</h2>
+            <p>Have a question, project idea, or opportunity? Send me a message using the form below or email me directly at <a href="mailto:rahmadalansi@gmail.com">rahmadalansi@gmail.com</a>.</p>
+            <form id="contact-form" onsubmit="return sendEmail(event);">
+                <fieldset>
+                    <legend>Send a Message</legend>
+                    <label for="contactName">Full Name:</label><br />
+                    <input type="text" id="contactName" name="name" placeholder="Your full name" required="required" /><br />
+
+                    <label for="contactEmail">Email Address:</label><br />
+                    <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required="required" /><br />
+
+                    <label for="contactSubject">Subject:</label><br />
+                    <select id="contactSubject" name="subject">
+                        <option value="Collaboration">Project Collaboration</option>
+                        <option value="Internship">Internship / Career</option>
+                        <option value="General">General Question</option>
+                    </select><br />
+
+                    <label for="contactMessage">Message:</label><br />
+                    <textarea id="contactMessage" name="message" rows="5" cols="40" placeholder="Write your message here..." required="required"></textarea><br />
+
+                    <input type="submit" value="Send Email" class="btn" />
+                    <input type="reset" value="Clear Form" class="btn btn-rose" />
+                </fieldset>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; Developed by Rahma Dalansi &mdash; My Portfolio for a Web Project</p>
+        <p>
+            <a href="">rahmadalansi@gmail.com</a> |
+            <a href="https://github.com/RahmaDalansi" target="_blank">GitHub</a> |
+            <a href="https://www.linkedin.com/in/rahma-d-997302141/" target="_blank">LinkedIn</a>
+        </p>
+    </footer>
+</body>
+</html>

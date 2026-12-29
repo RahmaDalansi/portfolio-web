@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Quiz | My Portfolio for a Web Project</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript" src="js/script.js"></script>
+</head>
+<body>
+    <header>
+        <p class="eyebrow">Rahma Dalansi &bull; Web Programming I</p>
+        <h1>My Portfolio for a Web Project</h1>
+        <p class="subtitle">Computer Engineering Student at IIT Sfax & Information Systems Developer</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="academic.html">Academic</a></li>
+            <li><a href="skills.html">IT Skills</a></li>
+            <li><a href="internships.html">Internships</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quiz.html" class="active-link">Video Quiz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="testimonial.html">IIT Sfax</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section>
+            <h2>Interactive Video Quiz: How the Internet Works (5 Min)</h2>
+            <p>
+                Watch the short 5-minute video <strong>&ldquo;How the Internet Works in 5 Minutes&rdquo;</strong>
+                by Aaron Titus below, then complete the mixed-input quiz to receive your personalized score profile!
+            </p>
+            <iframe class="embed-frame"
+                    src="https://www.youtube.com/embed/7_LPdttKXPc"
+                    title="How the Internet Works in 5 Minutes"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen="allowfullscreen">
+            </iframe>
+            <p style="text-align:center; font-size:0.88em;">
+                If the embed does not load offline, watch it directly on
+                <a href="https://www.youtube.com/watch?v=7_LPdttKXPc" target="_blank">YouTube</a>.
+            </p>
+        </section>
+
+        <section>
+            <h2>Answer the Quiz</h2>
+            <form id="quizForm" name="quizForm">
+                <fieldset>
+                    <legend>1. According to the video, what is the Internet physically?</legend>
+                    <input type="radio" name="q1" value="a" id="q1a" /><label for="q1a" class="option-label">A fuzzy cloud floating in the sky</label><br />
+                    <input type="radio" name="q1" value="b" id="q1b" /><label for="q1b" class="option-label">A physical wire/cable buried in the ground</label><br />
+                    <input type="radio" name="q1" value="c" id="q1c" /><label for="q1c" class="option-label">A single giant satellite</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. Computers connected directly to the Internet are called:</legend>
+                    <input type="radio" name="q2" value="a" id="q2a" /><label for="q2a" class="option-label">Browsers</label><br />
+                    <input type="radio" name="q2" value="b" id="q2b" /><label for="q2b" class="option-label">Monitors</label><br />
+                    <input type="radio" name="q2" value="c" id="q2c" /><label for="q2c" class="option-label">Servers</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>3. How do client devices normally connect to the Internet?</legend>
+                    <select id="q3Select" name="q3Select">
+                        <option value="">-- Choose an answer --</option>
+                        <option value="isp">Through an Internet Service Provider (ISP)</option>
+                        <option value="usb">Through a USB flash drive</option>
+                        <option value="bluetooth">Only through Bluetooth</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>4. Which device shuttles packets of information across the Internet?</legend>
+                    <input type="checkbox" id="q4Routers" name="q4Routers" /><label for="q4Routers" class="option-label">Routers</label><br />
+                    <input type="checkbox" id="q4Printer" name="q4Printer" /><label for="q4Printer" class="option-label">Printers</label><br />
+                    <input type="checkbox" id="q4Scanner" name="q4Scanner" /><label for="q4Scanner" class="option-label">Scanners</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>5. What can be transmitted inside Internet packets?</legend>
+                    <input type="radio" name="q5" value="a" id="q5a" /><label for="q5a" class="option-label">E-mail, pictures, and web pages</label><br />
+                    <input type="radio" name="q5" value="b" id="q5b" /><label for="q5b" class="option-label">Only plain text files</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>6. What 2-letter abbreviation identifies a device&rsquo;s Internet Protocol address?</legend>
+                    <input type="text" id="q6Text" name="q6Text" placeholder="Type 2 letters (e.g., IP)" />
+                </fieldset>
+
+                <fieldset>
+                    <legend>7. Roughly how many minutes long is this video?</legend>
+                    <input type="number" id="q7Number" name="q7Number" min="1" max="60" placeholder="Enter a number" />
+                </fieldset>
+
+                <fieldset>
+                    <legend>8. When you browse a website on your laptop, your laptop acts as a:</legend>
+                    <select id="q8Select" name="q8Select">
+                        <option value="">-- Choose an answer --</option>
+                        <option value="client">Client</option>
+                        <option value="cable">Fiber-optic cable</option>
+                        <option value="satellite">Satellite</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>9. Can packets take different routes to reach the same destination?</legend>
+                    <input type="radio" name="q9" value="a" id="q9a" /><label for="q9a" class="option-label">Yes, and they are reassembled at the destination</label><br />
+                    <input type="radio" name="q9" value="b" id="q9b" /><label for="q9b" class="option-label">No, they must use one locked wire</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>10. (Bonus Point) How confident do you feel explaining how the Internet works? <span id="confidenceValue">5 / 10</span></legend>
+                    <input type="range" id="q10Confidence" name="q10Confidence" min="1" max="10" value="5" onchange="updateConfidenceLabel();" oninput="updateConfidenceLabel();" />
+                </fieldset>
+
+                <button type="button" class="btn" onclick="checkVideoQuiz();">Submit Quiz & Get My Profile</button>
+                <button type="reset" class="btn btn-rose">Reset Form</button>
+            </form>
+            <div id="quizResult"></div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; Developed by Rahma Dalansi &mdash; My Portfolio for a Web Project</p>
+        <p>
+            <a href="">rahmadalansi@gmail.com</a> |
+            <a href="https://github.com/RahmaDalansi" target="_blank">GitHub</a> |
+            <a href="https://www.linkedin.com/in/rahma-d-997302141/" target="_blank">LinkedIn</a>
+        </p>
+    </footer>
+</body>
+</html>
